@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Performance Analyzer</h1>
+
+    <div class="buttons">
+        <button onclick="openModal()">➕ Add</button>
+        <button onclick="displayAll()">📋 Display</button>
+        <button onclick="searchStudent()">🔍 Search</button>
+        <button onclick="showTopper()">🏆 Topper</button>
+        <button onclick="classStats()">📊 Stats</button>
+        <button onclick="gradeDistribution()">📈 Grades</button>
+    </div>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Add Student</h2>
+
+            <input id="regNo" placeholder="Reg No">
+            <input id="name" placeholder="Name">
+            <input id="m1" type="number" placeholder="Marks 1">
+            <input id="m2" type="number" placeholder="Marks 2">
+            <input id="m3" type="number" placeholder="Marks 3">
+
+            <div class="modal-buttons">
+                <button onclick="addStudent()">Save</button>
+                <button onclick="closeModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <h2>📌 Output</h2>
+    <div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
